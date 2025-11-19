@@ -1,0 +1,37 @@
+# 3D Reconstruction from Images - Dependencies
+# Windows 11 Production Application
+
+# GUI Framework
+PyQt6==6.6.1
+PyQt6-Qt6==6.6.1
+PyQt6-sip==13.6.0
+
+# Computer Vision & 3D Reconstruction
+opencv-python==4.9.0.80
+opencv-contrib-python==4.9.0.80
+open3d==0.18.0
+
+# Image Processing
+Pillow==10.2.0
+imageio==2.34.0
+
+# Numerical Computing
+numpy==1.26.4
+scipy==1.12.0
+
+# 3D Graphics & Visualization
+vtk==9.3.0
+matplotlib==3.8.3
+
+# Multi-processing & Performance
+tqdm==4.66.2
+
+# File Handling
+pyqt6-tools==6.4.2.3.3
+
+# Build & Packaging (Development)
+pyinstaller==6.4.0
+auto-py-to-exe==2.42.0
+
+# Logging & Utilities
+colorama==0.4.6
